@@ -1,26 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="PURYA ROAD؛ بازی رانندگی و گردش آزاد در شهر و جاده‌ها برای اندروید.">
-<title>PURYA ROAD | گردش آزاد</title>
-
+<meta name="description" content="STREET LEGEND؛ بازی رانندگی و گردش آزاد در شهر و جاده‌ها برای اندروید.">
+<title>STREET LEGEND | گردش آزاد</title>
 <style>
 :root{--red:#ff1738;--bg:#08090b;--panel:#141519;--muted:#a3a3aa}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:#fff;font-family:Tahoma,Arial,sans-serif;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
-
-header{
-height:76px;padding:0 7%;display:flex;align-items:center;
-justify-content:space-between;background:#090909ed;
-border-bottom:1px solid #25252b;position:sticky;top:0;
-z-index:20;backdrop-filter:blur(14px)
-}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#090909ed;border-bottom:1px solid #25252b;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
 .brand{display:flex;align-items:center;gap:11px;font-weight:900;direction:ltr;font-size:21px}
 .brand img{width:43px;height:43px;object-fit:cover;border-radius:10px}
 .brand span{color:var(--red)}
@@ -28,13 +20,7 @@ nav{display:flex;gap:25px}
 nav a{font-size:13px;color:#b8b8bf}
 nav a:hover{color:var(--red)}
 .menu{display:none;background:none;border:0;color:white;font-size:26px}
-
-.hero{
-min-height:570px;padding:65px 8%;display:grid;
-grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;
-background:radial-gradient(ellipse at 75% 45%,#4a0714 0%,#20070d 34%,transparent 68%),linear-gradient(125deg,#090909,#10090c);
-position:relative;overflow:hidden
-}
+.hero{min-height:570px;padding:65px 8%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;background:radial-gradient(ellipse at 75% 45%,#4a0714 0%,#20070d 34%,transparent 68%),linear-gradient(125deg,#090909,#10090c);position:relative;overflow:hidden}
 .hero-copy,.hero-art{position:relative;z-index:1}
 .pill{display:inline-flex;padding:9px 15px;border:1px solid #ff17385c;background:#ff173817;color:#ff7184;border-radius:30px;font-size:12px}
 h1{font-family:Arial,sans-serif;font-size:clamp(48px,8vw,84px);line-height:1.03;direction:ltr;text-align:right;letter-spacing:-3px;margin:22px 0}
@@ -47,7 +33,6 @@ h1 span{color:var(--red);text-shadow:0 0 30px #ff17384d}
 .hero-art{display:flex;justify-content:center;align-items:center}
 .hero-art img{width:min(100%,390px);aspect-ratio:1;object-fit:contain;border-radius:25px;filter:drop-shadow(0 20px 50px #ff17383b);animation:float 4s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px)}}
-
 .section{padding:65px 8%}
 .heading{font-size:25px;font-weight:900;margin-bottom:10px}
 .heading span{color:var(--red)}
@@ -58,28 +43,23 @@ h1 span{color:var(--red);text-shadow:0 0 30px #ff17384d}
 .ico{font-size:26px;margin-bottom:12px}
 .spec small{display:block;color:#92929b;font-size:12px}
 .spec strong{display:block;margin-top:8px;font-size:14px}
-
 .download{margin:0 8% 65px;padding:38px 20px;text-align:center;border:1px solid #762033;border-radius:18px;background:radial-gradient(ellipse at center,#3b0b17,#16090d 70%);box-shadow:0 0 50px #ff173810}
 .download h2{font-size:26px;margin-bottom:12px}
 .download h2 span{color:var(--red)}
 .download p{color:#c0b9bd;font-size:13px;line-height:2;margin-bottom:22px}
 .note{font-size:11px;color:#85818a;margin-top:15px}
-
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .feature{text-align:right;padding:25px}
 .feature .ico{width:48px;height:48px;display:grid;place-items:center;border:1px solid #ff17384c;background:#ff173817;border-radius:13px}
 .feature h3{font-size:15px;margin-bottom:10px}
 .feature p{font-size:12px;color:#aaa;line-height:2}
-
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .shot{overflow:hidden;border:1px solid #343039;border-radius:14px;background:#141414}
 .shot img{display:block;width:100%;height:210px;object-fit:cover;transition:transform .4s}
 .shot:hover img{transform:scale(1.045)}
 .shot figcaption{padding:13px 15px;color:#ddd;font-size:12px}
-
 footer{padding:30px 8%;border-top:1px solid #24242a;text-align:center;color:#777;font-size:11px;line-height:2}
 .footbrand{font-family:Arial,sans-serif;font-size:20px;font-weight:900;color:var(--red);direction:ltr;margin-bottom:8px}
-
 @media(max-width:760px){
 header{height:68px;padding:0 5%}
 nav{display:none;position:absolute;top:68px;right:0;left:0;padding:18px 7%;background:#101014;border-bottom:1px solid #333;flex-direction:column;gap:18px}
@@ -98,68 +78,46 @@ h1{text-align:center}
 }
 </style>
 </head>
-
 <body>
 <header>
 <a class="brand" href="#home">
-<img src="assets/logo.png" alt="لوگوی PURYA ROAD">
-<span>PURYA</span> ROAD
+<img src="assets/logo.png" alt="لوگوی STREET LEGEND">
+<span>STREET</span> LEGEND
 </a>
-
 <nav id="nav">
-<a href="#home">خانه</a>
-<a href="#specs">مشخصات</a>
-<a href="#features">امکانات</a>
-<a href="#gallery">گالری تصاویر</a>
-<a href="#download">دانلود</a>
+<a href="#home">خانه</a><a href="#specs">مشخصات</a><a href="#features">امکانات</a><a href="#gallery">گالری تصاویر</a><a href="#download">دانلود</a>
 </nav>
-
 <button class="menu" aria-label="باز کردن منو" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </header>
-
 <main>
 <section class="hero" id="home">
 <div class="hero-copy">
 <div class="pill">🌆 تجربه رانندگی و گردش آزاد</div>
-<h1>PURYA<br><span>ROAD</span></h1>
-<p class="lead">
-آزادانه در شهر و جاده‌ها رانندگی کن؛ محیط‌های مختلف را بگرد،
-پشت فرمان ماشینت بنشین و شهر را با سبک خودت کشف کن.
-اینجا خبری از مسابقه اجباری نیست؛ جاده برای گشت‌وگذار توست!
-</p>
+<h1>STREET<br><span>LEGEND</span></h1>
+<p class="lead">آزادانه در شهر و جاده‌ها رانندگی کن؛ محیط‌های مختلف را بگرد، پشت فرمان ماشینت بنشین و شهر را با سبک خودت کشف کن. اینجا خبری از مسابقه اجباری نیست؛ جاده برای گشت‌وگذار توست!</p>
 <div class="actions">
 <a class="btn" href="#download">⬇ دانلود بازی</a>
 <a class="btn secondary" href="#gallery">▣ دیدن تصاویر بازی</a>
 </div>
 </div>
-
-<div class="hero-art">
-<img src="assets/logo.png" alt="لوگوی بازی PURYA ROAD">
-</div>
+<div class="hero-art"><img src="assets/logo.png" alt="لوگوی بازی STREET LEGEND"></div>
 </section>
-
 <section class="section" id="specs">
 <h2 class="heading">مشخصات <span>بازی</span></h2>
-<p class="sub">اطلاعات نسخه قابل دانلود PURYA ROAD</p>
+<p class="sub">اطلاعات نسخه قابل دانلود STREET LEGEND</p>
 <div class="specs">
 <div class="spec"><div class="ico">📱</div><small>پلتفرم</small><strong>Android</strong></div>
-<div class="spec"><div class="ico">📦</div><small>حجم فایل</small><strong>حدود ۱۰۸ مگابایت</strong></div>
+<div class="spec"><div class="ico">📦</div><small>حجم فایل</small><strong>حدود ۱۱۱ مگابایت</strong></div>
 <div class="spec"><div class="ico">📁</div><small>فرمت</small><strong>APK</strong></div>
 <div class="spec"><div class="ico">🌆</div><small>سبک بازی</small><strong>گردش آزاد</strong></div>
 </div>
 </section>
-
 <section class="download" id="download">
 <h2>شهر منتظر <span>توست!</span></h2>
-<p>نسخه اندروید PURYA ROAD را دریافت کن و گردش آزاد را شروع کن.<br>دانلود رایگان فایل APK</p>
-
-<a class="btn" href="https://drive.google.com/uc?export=download&id=1iLC8-vhl0cojX61oxw3cleFxrIFK4Cl3" target="_blank" rel="noopener">
-⬇ دانلود و نصب بازی
-</a>
-
-<div class="note">ANDROID • APK • حدود 108 MB</div>
+<p>نسخه اندروید STREET LEGEND را دریافت کن و گردش آزاد را شروع کن.<br>دانلود رایگان فایل APK</p>
+<a class="btn" href="https://github.com/dnpurya-star/Purya-Road/releases/download/V1.0.0/streetlegend.apk">⬇ دانلود و نصب بازی</a>
+<div class="note">ANDROID • APK • حدود 111 MB</div>
 </section>
-
 <section class="section" id="features">
 <h2 class="heading">امکانات <span>بازی</span></h2>
 <p class="sub">یک تجربه رانندگی آزاد، بدون تمرکز بر مسابقه</p>
@@ -169,30 +127,16 @@ h1{text-align:center}
 <article class="feature"><div class="ico">🚘</div><h3>رانندگی آزاد</h3><p>با سرعت دلخواهت حرکت کن و مسیر خودت را انتخاب کن.</p></article>
 </div>
 </section>
-
 <section class="section" id="gallery">
 <h2 class="heading">گالری <span>بازی</span></h2>
-<p class="sub">چند نما از محیط و تجربه رانندگی در PURYA ROAD</p>
+<p class="sub">چند نما از محیط و تجربه رانندگی در STREET LEGEND</p>
 <div class="gallery">
-<figure class="shot">
-<img src="assets/city-interior.jpg" alt="نمای داخل خودرو در بازی">
-<figcaption>نمای داخل خودرو</figcaption>
-</figure>
-<figure class="shot">
-<img src="assets/city-drive.jpg" alt="رانندگی در خیابان‌های شهر">
-<figcaption>گردش در شهر</figcaption>
-</figure>
-<figure class="shot">
-<img src="assets/desert-road.jpg" alt="رانندگی در جاده بیابانی">
-<figcaption>جاده و طبیعت</figcaption>
-</figure>
+<figure class="shot"><img src="assets/city-interior.jpg" alt="نمای داخل خودرو در بازی"><figcaption>نمای داخل خودرو</figcaption></figure>
+<figure class="shot"><img src="assets/city-drive.jpg" alt="رانندگی در خیابان‌های شهر"><figcaption>گردش در شهر</figcaption></figure>
+<figure class="shot"><img src="assets/desert-road.jpg" alt="رانندگی در جاده بیابانی"><figcaption>جاده و طبیعت</figcaption></figure>
 </div>
 </section>
 </main>
-
-<footer>
-<div class="footbrand">PURYA ROAD</div>
-© 2026 PURYA ROAD · وب‌سایت رسمی بازی
-</footer>
+<footer><div class="footbrand">STREET LEGEND</div>© 2026 STREET LEGEND · وب‌سایت رسمی بازی</footer>
 </body>
 </html>
